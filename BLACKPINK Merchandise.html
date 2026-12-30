@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport"content="width=device, intial-scale=1">
+    <title>Grid layout</title>
+
+    <style>
+        body {
+            background-color: lightpink;
+            font-family: arial;
+            margin:20px;
+        }
+        h1 {
+            background-color: black;
+            text-align: center;
+            color:lightpink;
+        }
+        .content {
+            text-align: center;
+        }
+        .BLACKPINK {
+            width: 200px;
+            height: 200px;
+            display: block;
+            margin: 0 auto;
+        }
+        .card {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid black;
+            box-shadow: 0 2px 5px #00000020;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 15px;
+        }
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+
+
+    </style>
+
+</head>
+
+<body>
+
+<h1>BLACKPINK MERCHANDISE</h1>
+
+<p class="content">BLACKPINK merchandise spans official lightsticks, tour apparel, music albums, and lifestyle collections released by YG Entertainment and the BLACKPINK Official Store.</p>
+
+<h2 class="content">BLACKPINK COLLECTION</h2>
+
+<div class="card-container">
+
+<div class="card">
+    <img src="C:\Users\User\OneDrive\Documents\HTML IMD318\tumbler bp.webp" alt="image-1" class="BLACKPINK">
+    <h3 class="content">BLACKPINK Tumbler_Pink</h3>
+    <p class="content">RM78.00 MYR</p>
+</div>
+
+<div class="card">
+    <img src="C:\Users\User\OneDrive\Documents\HTML IMD318\jacket bp.webp" alt="image-2" class="BLACKPINK">
+    <h3 class="content">BLACKPINK Moto Racing Jacket</h3>
+    <p class="content">RM1,034.00 MYR</p>
+</div>
+
+<div class="card">
+    <img src="C:\Users\User\OneDrive\Documents\HTML IMD318\cap bp.webp" alt="image-3" class="BLACKPINK">
+    <h3 class="content">BLACKPINK Cotton Twill Front Trucker Hat</h3>
+    <p class="content">RM140.00 MYR</p>
+</div>
+
+</div>
+
+<dic class="card-container">
+
+<div class="card">
+    <img src="C:\Users\User\OneDrive\Documents\HTML IMD318\keychain bp.webp" alt="image-4" class="BLACKPINK">
+    <h3>BLACKPINK Acrylic Character Keychain</h3>
+    <p>RM47.00 MYR</p>
+</div>
+
+<div class="card">
+    <img src="C:\Users\User\OneDrive\Documents\HTML IMD318\pet collar bp.webp" alt="image-5" class="BLACKPINK">
+    <h3>BLACKPINK Pet Collar</h3>
+    <p>RM63.00 MYR</p>
+</div>
+
+<div class="card">
+    <img src="C:\Users\User\OneDrive\Documents\HTML IMD318\character bp.webp" alt="image-6" class="BLACKPINK">
+    <h3>BLACKPINK Character Ornament Set</h3>
+    <p>RM63.00 MYR</p>
+</div>
+
+</dic>
+
+
+
